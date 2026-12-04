@@ -1,0 +1,16 @@
+{
+  "schemaVersion": 1,
+  "id": "novoiddeath",
+  "version": "${version}",
+  "name": "No Void Death",
+  "description": "Cancels void (OUT_OF_WORLD) damage for Creative mode players only.",
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": { "main": ["com.mojide.novoiddeath.NoVoidDeath"] },
+  "depends": {
+    "fabricloader": ">=0.20.1",
+    "minecraft": "~26.3",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}
