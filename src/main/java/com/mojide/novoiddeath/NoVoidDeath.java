@@ -12,6 +12,6 @@ public class NoVoidDeath implements ModInitializer {
         ServerLivingEntityEvents.ALLOW_DAMAGE.register((entity, source, amount) ->
                 !(entity instanceof Player player
                         && player.isCreative()
-                        && source.is(DamageTypes.OUT_OF_WORLD)));
+                        && source.is(DamageTypes.FELL_OUT_OF_WORLD)));
     }
 }
